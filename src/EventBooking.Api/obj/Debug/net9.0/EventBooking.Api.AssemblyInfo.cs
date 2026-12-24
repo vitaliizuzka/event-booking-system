@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EventBooking.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d879ebf0824b86e775fac1a8f8065aaba53be91f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ec8679c284031e0805060e88e7a474ebd32738c")]
 [assembly: System.Reflection.AssemblyProductAttribute("EventBooking.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EventBooking.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

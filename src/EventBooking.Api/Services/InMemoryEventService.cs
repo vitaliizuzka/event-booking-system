@@ -12,7 +12,7 @@ namespace EventBooking.Api.Services
         {
             var evt = new Event
             {
-                Id = new Guid(),
+                Id = Guid.NewGuid(),
                 Title = createRequest.Title,
                 Description = createRequest.Description,
                 StartAt = createRequest.StartAt!.Value,
