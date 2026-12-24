@@ -31,3 +31,7 @@ D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\re
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\EventBooking.Api.pdb
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\EventBooking.Api.genruntimeconfig.cache
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\ref\EventBooking.Api.dll
+D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\EventBooking.Api.sourcelink.json
+D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
