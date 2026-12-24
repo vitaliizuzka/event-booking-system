@@ -1,11 +1,9 @@
 ﻿namespace EventBooking.Api.Dtos
 {
-    public class EventResponse
-    {
-        public record EvenResponce(
-            Guid Id,
-            string Title,
-            DateTime StartAt,
-            DateTime EndAt);
-    }
+    public record EventResponse(
+        Guid Id,
+        string Title,
+        string? Description,
+        DateTime StartAt,
+        DateTime EndAt);
 }

@@ -24,7 +24,6 @@ D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\st
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\staticwebassets.build.json.cache
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\staticwebassets.development.json
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\swae.build.ex.cache
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\EventBoo.AAE072ED.Up2Date
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\EventBooking.Api.dll
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\refint\EventBooking.Api.dll
@@ -35,3 +34,4 @@ D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\Ev
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Yandex\C_middle\event-booking-system\src\EventBooking.Api\obj\Debug\net9.0\swae.build.ex.cache
